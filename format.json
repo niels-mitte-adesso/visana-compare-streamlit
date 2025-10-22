@@ -1,0 +1,23 @@
+{
+  "differences": [
+    {
+      "attribute": "Gültigkeit",
+      "values": [
+        "ab 1. Januar 2023",                // Visana
+        "Ausgabe Januar 2004 (Fassung 2009)" // Sanitas
+      ]
+    },
+    {
+      "attribute": "Versicherungsart",
+      "values": [
+        "Kapitalversicherung bei Tod oder Invalidität durch Krankheit (Summenversicherung)",
+        "Zusatzversicherung für wirtschaftliche Folgen von Krankheit, Mutterschaft und Unfall (Kostenversicherung)"
+      ]
+    }
+    // ... more entries
+  ],
+  "insurers": [
+    "Visana Versicherungen AG",
+    "Sanitas Privatversicherungen AG"
+  ]
+}
